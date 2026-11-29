@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/diodemusic/memento-kv/main/assets/logo.png" alt="memento-kv logo" width="600">
+  <img src="https://raw.githubusercontent.com/diodemusic/memento-kv/main/assets/logo.png" alt="memento-kv logo" width="400">
 </p>
 
 # memento-kv
